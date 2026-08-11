@@ -3,6 +3,7 @@ version: "0.2.4.4"
 slug: "bambuddy"
 description: "Local Bambuddy Add-on"
 url: "https://bambuddy.cool/"
+host_network: true
 arch:
   - amd64
   - aarch64
